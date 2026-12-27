@@ -1,0 +1,3 @@
+# app-ads.txt для MukrosDev (ru.aquasort.game)
+# После регистрации в РСЯ (partner.yandex.ru/apps) замените комментарий ниже на точную строку из кабинета Яндекса.
+# Пример формата: direct.yandex.ru, 12345678, DIRECT, ...
